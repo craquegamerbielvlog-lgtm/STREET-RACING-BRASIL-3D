@@ -1,0 +1,13 @@
+STREET RACING BRASIL 3D
+
+Como publicar no GitHub Pages:
+1. Entre no GitHub e abra o repositório do seu jogo.
+2. Toque em Add file > Upload files.
+3. Envie o arquivo index.html desta pasta.
+4. Toque em Commit changes.
+5. Abra Settings > Pages.
+6. Em Build and deployment, escolha Deploy from a branch.
+7. Selecione a branch main e a pasta /(root), depois Save.
+8. Aguarde a publicação e abra o endereço mostrado em Settings > Pages.
+
+Observação: o jogo usa Three.js e fontes externas, então precisa de internet para carregar esses recursos. O progresso e os carros salvos ficam no armazenamento local do navegador do aparelho.
